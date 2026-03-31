@@ -1,0 +1,20 @@
+---
+alwaysApply: true
+---
+Project Name: VibeDotnetMcp
+
+Local MCP server to give LLM better access to .NET Core C# codebases.
+
+Should have settings file where user can set one or many references to .csproj of a .NET C# project.
+
+Tech Stack:
+- .NET Core
+- C#
+- Roslyn
+- Microsoft.McpServer.ProjectTemplates
+
+Tools provided by MCP server:
+ - find symbol by full name like Project.Namespace.Class.Method
+ - get method signature
+ - get symbol dependencies
+ 

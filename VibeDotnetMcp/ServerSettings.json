@@ -1,0 +1,8 @@
+{
+  "ServerSettings": {
+    "ProjectPaths": [],
+    "DatabasePath": ".data/vibedotnetmcp-index.sqlite",
+    "MaxSnippetLength": 500,
+    "EnableStartupIndexing": true
+  }
+}
